@@ -1,0 +1,5 @@
+[31-Jan-2022 07:04:31 America/New_York] PHP Notice:  Undefined index: im_n in /home/serverpeace/public_html/memegenerator/forchatbot/templates/image.php on line 2
+[31-Jan-2022 07:04:31 America/New_York] PHP Notice:  Undefined index: input in /home/serverpeace/public_html/memegenerator/forchatbot/templates/image.php on line 3
+[31-Jan-2022 07:04:31 America/New_York] PHP Notice:  Undefined index: input in /home/serverpeace/public_html/memegenerator/forchatbot/templates/image.php on line 4
+[31-Jan-2022 07:04:31 America/New_York] PHP Notice:  Undefined index: input in /home/serverpeace/public_html/memegenerator/forchatbot/templates/image.php on line 6
+[31-Jan-2022 07:04:31 America/New_York] PHP Notice:  Undefined index: text1 in /home/serverpeace/public_html/memegenerator/forchatbot/templates/image.php on line 14
